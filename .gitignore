@@ -1,0 +1,11 @@
+# Root
+.expo/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI tools (opsional)
+**/.claude
+**/.kiro
